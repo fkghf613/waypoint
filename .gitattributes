@@ -1,3 +1,4 @@
 *.exe binary
 *.csv -text
 *.json -text
+*.jar binary
