@@ -5,7 +5,8 @@
 | 파일 | 만든 사람 | 라이선스 | 원본 |
 |---|---|---|---|
 | tacz-neoforge-1.21.1-1.2.0-hotfix2.jar | Serene Wave Studio, Timeless Squad, NeoForge 이식: MUKSC | 코드 GPL-3.0, 그림과 소리 CC BY-NC-ND 4.0 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero), [소스](https://github.com/MUKSC/TACZ-1.21.1) |
-| UFFieldHUD-1.21.1-4.10.7.jar | Urban Frontier | MIT | 우리 서버 모드 |
+| UFFieldHUD-1.21.1-4.10.9.jar | Urban Frontier | MIT | 우리 서버 모드 |
+| UFFieldHUD-1.21.1-4.10.7.jar | Urban Frontier | MIT | 우리 서버 모드 (예전 버전) |
 | UFFieldHUD-1.21.1-4.10.1.jar | Urban Frontier | MIT | 우리 서버 모드 (예전 버전) |
 | UFFieldHUD-1.21.1-4.8.0.jar | Urban Frontier | MIT | 우리 서버 모드 (예전 버전) |
 | UFFieldHUD-1.21.1-4.7.0.jar | Urban Frontier | MIT | 우리 서버 모드 (예전 버전) |
