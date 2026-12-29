@@ -18,7 +18,8 @@
 | UFFieldHUD-1.21.1-4.8.0.jar | Urban Frontier | MIT | 우리 서버 모드 (예전 버전) |
 | UFFieldHUD-1.21.1-4.7.0.jar | Urban Frontier | MIT | 우리 서버 모드 (예전 버전) |
 | UFFieldHUD-1.21.1-4.6.0.jar | Urban Frontier | MIT | 우리 서버 모드 (예전 버전) |
-| arkaharbor-1.21.1-1.31.1.jar | WAYPOINT | 저작권 보유 (WAYPOINT) | 우리 서버 모드 (항구 맵) |
+| arkaharbor-1.21.1-1.31.2.jar | WAYPOINT | 저작권 보유 (WAYPOINT) | 우리 서버 모드 (항구 맵) |
+| arkaharbor-1.21.1-1.31.1.jar | WAYPOINT | 저작권 보유 (WAYPOINT) | 우리 서버 모드, 예전 버전 (항구 맵) |
 | arkaharbor-1.21.1-1.31.0.jar | WAYPOINT | 저작권 보유 (WAYPOINT) | 우리 서버 모드, 예전 버전 (항구 맵) |
 | arkaharbor-1.21.1-1.30.0.jar | WAYPOINT | 저작권 보유 (WAYPOINT) | 우리 서버 모드, 예전 버전 (항구 맵) |
 | arkaharbor-1.21.1-1.29.0.jar | WAYPOINT | 저작권 보유 (WAYPOINT) | 우리 서버 모드, 예전 버전 (항구 맵) |
