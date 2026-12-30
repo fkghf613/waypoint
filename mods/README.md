@@ -5,5 +5,5 @@
 | 파일 | 만든 사람 | 라이선스 | 원본 |
 |---|---|---|---|
 | tacz-neoforge-1.21.1-1.2.0-hotfix2.jar | Serene Wave Studio, Timeless Squad, NeoForge 이식: MUKSC | 코드 GPL-3.0, 그림과 소리 CC BY-NC-ND 4.0 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero), [소스](https://github.com/MUKSC/TACZ-1.21.1) |
-| UFFieldHUD-1.21.1-4.22.1.jar | WAYPOINT | 저작권 보유 (WAYPOINT) | 우리 서버 모드 |
+| UFFieldHUD-1.21.1-4.22.2.jar | WAYPOINT | 저작권 보유 (WAYPOINT) | 우리 서버 모드 |
 | arkaharbor-1.21.1-1.31.5.jar | WAYPOINT | 저작권 보유 (WAYPOINT) | 우리 서버 모드 (항구 맵) |
