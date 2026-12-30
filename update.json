@@ -1,8 +1,8 @@
 {
- "version": "1.1.36",
- "size": 33687552,
- "sha256": "acf624f0c67f1bd22c13c47ebbad7fcf27d124a472b1c6c7df3094a414d30dfb",
+ "version": "1.1.37",
+ "size": 33768448,
+ "sha256": "c198fb3a7de4057d3ab492040f0df7bb259cb4ccf1db3f75e26d7fd23367cfbd",
  "urls": [
-  "https://raw.githubusercontent.com/fkghf613/waypoint/4b944e6a06c8c13420bf3ab2d7a4598989095ad5/WAYPOINT.exe"
+  "https://raw.githubusercontent.com/fkghf613/waypoint/3d2ecc114f0cc161636a95d9228555ea0b6caf1e/WAYPOINT.exe"
  ]
 }
